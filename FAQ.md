@@ -11,7 +11,7 @@ No, and there won't be.
 
 ### Are there some important things I might want to know before spinning up an instance?
 
-Yes. (todo: add a page describing all constraints)
+Yes. [Read about them here.](https://github.com/bartosz11/binsights/wiki/Constraints)
 
 
 ### How do you spell the name?
